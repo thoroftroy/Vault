@@ -1,5 +1,9 @@
 # Vault changelog
 
+## v0.8.6
+
+- **Every question and name box follows your look.** Many of them had stock purple buttons, and stayed light in the dark looks
+
 ## v0.8.5
 
 - Double-tap a word in any text box to select it, like everywhere else on the phone. Before, a double tap only moved the cursor
